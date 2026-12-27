@@ -40984,5 +40984,30 @@
 			"ground_robotic_complexes":	5,
 			"bridges":					0
 		}
+	},
+	{
+		"day": 1763,
+		"date": "2026-12-22",
+		"humanDate": "December 22, 2026",
+		"reported_by": "General Staff of the Armed Forces of Ukraine as of 6:39 AM EET",
+		"link": "https://www.facebook.com/GeneralStaff.ua/posts/pfbid021iX8UsUsGyCyreDqCtK7KS6vGfBCZBMDtx9FwR3t4wqShUGxu3F9cfvm116JWiUnl",
+		"losses": {
+			"personnel":				1899,
+			"tanks":					8,
+			"apv":						82,
+			"artillery_units":			12,
+			"mlrs":						0,
+			"air_defense_systems":		0,
+			"planes":					0,
+			"helicopters":				0,
+			"boats_and_warships":		0,
+			"submarines":				0,
+			"uav":						410,
+			"special_equipment":		5,
+			"vehicles_and_fuel_tanks":	279,
+			"cruise_missiles":			0,
+			"ground_robotic_complexes":	2,
+			"bridges":					0
+		}
 	}
 ]
